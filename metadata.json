@@ -1,0 +1,6 @@
+{
+  "name": "D Tube",
+  "description": "Native Android media downloader, browser with privacy shields, file manager, and Media3 music & video player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

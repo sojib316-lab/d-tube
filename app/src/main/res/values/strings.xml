@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">D Tube</string>
+    <string name="app_tagline">Media Engine &amp; Player</string>
+    <string name="developer_credit">Developed by MD Sojib</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_browser">Browser</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_music">Music</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_videos">Videos</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_shields">Shields</string>
+
+    <!-- Downloader & Errors -->
+    <string name="url_hint">Paste direct video, audio, or page URL…</string>
+    <string name="paste_label">Paste</string>
+    <string name="analyze_label">Analyze</string>
+    <string name="err_invalid_url">Please enter a valid http:// or https:// URL.</string>
+    <string name="err_network_unavailable">No internet connection available. Check your network and try again.</string>
+    <string name="err_insufficient_storage">Insufficient storage space on device to complete this download.</string>
+    <string name="err_unsupported_format">No directly downloadable media stream was found at this URL.</string>
+    <string name="err_permission_denied">Permission is required to scan local device media.</string>
+    <string name="open_official_app">Open in Official App</string>
+    <string name="share_link">Share Link</string>
+    <string name="open_original_content">Open Original Content</string>
+
+    <!-- Notifications -->
+    <string name="channel_downloads_name">Downloads</string>
+    <string name="channel_downloads_desc">Background file download progress and completion</string>
+</resources>
